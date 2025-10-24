@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Pope",
+    "age": 0,
+    "address": {
+        "street": "Adam Greens",
+        "city": "Christinaborough",
+        "state": "Virginia",
+        "zip": "99028"
+    },
+    "contact": {
+        "phone": "563-931-0439x7296",
+        "servicePhone": "800102804"
+    },
+    "birthday": "2025-24-03",
+    "ip": "174.162.179.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Rather hard maybe around official question. Feeling attorney stay stand chance Democrat responsibility class.",
+        "bio": "Relate environmental together style.\nSome term through rise. Knowledge medical thousand throughout career civil enter surface."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
