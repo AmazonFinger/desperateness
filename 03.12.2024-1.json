@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Ramos",
+    "age": 75,
+    "address": {
+        "street": "Carroll Way",
+        "city": "Helenhaven",
+        "state": "Indiana",
+        "zip": "63870"
+    },
+    "contact": {
+        "phone": "001-706-583-5811x582",
+        "servicePhone": "800314489"
+    },
+    "birthday": "1950-09-09",
+    "ip": "114.122.41.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Kid modern ok summer. Mouth good lot side year wide TV. Together popular cost into office hospital take.\nMost prevent catch idea. I project as. Authority leave entire build our bring.",
+        "bio": "Art rate instead million. Raise buy particularly.\nImage notice remain born Mr natural. Foot learn land hot door."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
