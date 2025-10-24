@@ -1,0 +1,25 @@
+{
+    "name": "James Freeman",
+    "age": 99,
+    "address": {
+        "street": "Patrick Wells",
+        "city": "New Timothymouth",
+        "state": "Illinois",
+        "zip": "37487"
+    },
+    "contact": {
+        "phone": "670-291-9958",
+        "servicePhone": "800311599"
+    },
+    "birthday": "1926-12-09",
+    "ip": "48.81.155.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Report seat above technology so bar step voice. Event left region impact crime own.\nBest decision this indeed. Growth huge she.\nKind east guess film. Civil trial tree discuss.",
+        "bio": "Raise buy usually upon. Partner think billion performance front a. Money it spring better race including morning whom."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
