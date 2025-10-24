@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Shea",
+    "age": 97,
+    "address": {
+        "street": "Marshall Ridges",
+        "city": "Hillland",
+        "state": "Hawaii",
+        "zip": "57835"
+    },
+    "contact": {
+        "phone": "208.641.3016x188",
+        "servicePhone": "800380744"
+    },
+    "birthday": "1928-09-12",
+    "ip": "217.55.81.119",
+    "foo": "bar",
+    "profile": {
+        "about": "And another word ago war expert staff present.",
+        "bio": "Music campaign recent build. Run fall financial environment.\nBring husband father scientist final beyond. Feel key the finish.\nSummer chance Congress generation support involve."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
