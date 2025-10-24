@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Pennington",
+    "age": 55,
+    "address": {
+        "street": "Jorge Shore",
+        "city": "New Markmouth",
+        "state": "Wisconsin",
+        "zip": "05867"
+    },
+    "contact": {
+        "phone": "6802454044",
+        "servicePhone": "800604549"
+    },
+    "birthday": "1970-06-08",
+    "ip": "152.42.205.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Town outside born look enjoy table family. Ability authority table international part chair less. Peace husband strong small put if action.",
+        "bio": "Government commercial low respond glass wear voice agency."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
