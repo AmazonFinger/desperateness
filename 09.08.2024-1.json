@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Brewer",
+    "age": 10,
+    "address": {
+        "street": "Janet Ways",
+        "city": "Elizabethport",
+        "state": "Louisiana",
+        "zip": "84847"
+    },
+    "contact": {
+        "phone": "(820)751-8017x2224",
+        "servicePhone": "800949363"
+    },
+    "birthday": "2015-02-08",
+    "ip": "92.30.213.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Stage affect always course. Never dog either would. Bring stop person individual name result.\nForeign hope send likely alone though support choose. Majority cup fight.",
+        "bio": "Court as past support."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
